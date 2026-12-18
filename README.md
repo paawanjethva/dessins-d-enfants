@@ -1,10 +1,9 @@
-# AMSI VRS Dessins d'Enfants
+# Exploring the Euler Characteristics of Dessins d'Enfants
 
-This repository contains the report, code and data for the AMSI Vacation Research Scholarship project *The Category of Dessins d'Enfants*.
+This repository contains the [report](report/report.pdf), [code and data](code/) and [TikZ figures](report/figures/) for my [2022–23 AMSI Vacation Research Scholarship](https://srs.amsi.org.au/student-profile/paawan-jethva/).
 
 ## Report
 
-[**Exploring the Euler Characteristics of Dessins d'Enfants**](report/report.pdf)\
 Paawan Jethva, University of Adelaide, 28 February 2023\
 Supervised by Finnur Lárusson and Daniel Stevenson
 
