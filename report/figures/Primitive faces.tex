@@ -1,0 +1,118 @@
+\documentclass[border=3pt]{standalone}
+\usepackage{Dessin-tikz}
+
+\begin{document}
+\scalebox{0.7}{
+\begin{tikzpicture}[baseline=0, scale = 0.82]
+    \draw[gray!50](2,1,0) node[]{$f_6$};
+    \draw[thick](4,2,0)--(0,2,0)--(0,2,2)--(4,2,2)--(4,2,0)--(4,0,0)--(4,0,2)--(0,0,2)--(0,2,2);
+    \draw[thick](4,2,2)--(4,0,2);
+    \draw[gray](4,0,0)--(0,0,0)--(0,2,0);
+    \draw[gray](0,0,0)--(0,0,2);
+    \draw(2,1,2) node[]{$f_1$};
+    \draw(2,2,1) node[]{$f_2$};
+    \draw(4,1,1) node[]{$f_3$};
+    \draw[gray!50](2,0,1) node[]{$f_4$};
+    \draw[gray!50](0,1,1) node[]{$f_5$};
+\end{tikzpicture}
+}
+\qquad
+
+\scalebox{0.7}{
+\begin{tikzpicture}[baseline=0, scale = 0.82]
+	\begin{pgfonlayer}{nodelayer}
+		\node [style=Black, scale = 0.3] (0) at (-1.25, 2) {};
+		\node [style=Black, scale = 0.3] (1) at (0, 0.75) {};
+		\node [style=Black, scale = 0.3] (2) at (-2.5, 0.75) {};
+		\node [style=Black, scale = 0.3] (3) at (-1.25, -0.5) {};
+		\node [style=Black, scale = 0.3] (6) at (1.75, 1.5) {};
+		\node [style=Black, scale = 0.3] (7) at (1.75, 0) {};
+		\node [style=Black, scale = 0.3] (8) at (3, 2) {};
+		\node [style=Black, scale = 0.3] (9) at (3, 0) {};
+		\node [style=Black, scale = 0.3] (10) at (5, 0) {};
+		\node [style=Black, scale = 0.3] (11) at (4, -0.75) {};
+		\node [style=Black, scale = 0.3] (12) at (5, 2) {};
+		\node [style=Black, scale = 0.3] (13) at (4, 1.5) {};
+		\node [style=Black, scale = 0.3] (14) at (-0.75, 0.75) {};
+        \node [] (f1) at (-1.5, 0.8) {$f_1$};
+        \node [] (f2) at (1.2, 0.8) {$f_2$};
+        \node [] (f3) at (4, 0.55) {$f_3$};
+        \node [] (f4) at (0.3, 1.7) {$f_4$};
+	\end{pgfonlayer}
+	\begin{pgfonlayer}{edgelayer}
+		\draw (0) to (1);
+		\draw (1) to (3);
+		\draw (0) to (2);
+		\draw (2) to (3);
+		\draw (1) to (6);
+		\draw (1) to (7);
+		\draw (6) to (7);
+		\draw (6) to (8);
+		\draw (8) to (9);
+		\draw (9) to (11);
+		\draw (11) to (10);
+		\draw (10) to (12);
+		\draw (8) to (13);
+		\draw (13) to (12);
+		\draw (14) to (1);
+	\end{pgfonlayer}
+\end{tikzpicture}
+}
+
+\qquad
+
+\scalebox{0.7}{
+\begin{tikzpicture}[baseline=0, scale = 0.82]
+	\begin{pgfonlayer}{nodelayer}
+		\node [style=Black, scale = 0.3] (0) at (-1.25, 2) {};
+		\node [style=Black, scale = 0.3] (1) at (0, 0.75) {};
+		\node [style=Black, scale = 0.3] (2) at (-2.5, 0.75) {};
+		\node [style=Black, scale = 0.3] (3) at (-1.25, -0.5) {};
+		\node [style=Black, scale = 0.3] (6) at (1.75, 1.5) {};
+		\node [style=Black, scale = 0.3] (7) at (1.75, 0) {};
+		\node [style=Black, scale = 0.3] (8) at (3, 2) {};
+		\node [style=Black, scale = 0.3] (9) at (3, 0) {};
+		\node [style=Black, scale = 0.3] (10) at (5, 0) {};
+		\node [style=Black, scale = 0.3] (11) at (4, -0.75) {};
+		\node [style=Black, scale = 0.3] (12) at (5, 2) {};
+		\node [style=Black, scale = 0.3] (13) at (4, 1.5) {};
+		\node [style=Black, scale = 0.3] (14) at (-0.75, 0.75) {};
+        \node [] (f1) at (4, 0.55) {$f_1$};
+	\end{pgfonlayer}
+	\begin{pgfonlayer}{edgelayer}
+		\draw[-{Latex[length=1.8mm]}] (0) to (1);
+		\draw[-{Latex[length=1.8mm]}] (1) to (3);
+		\draw[-{Latex[length=1.8mm]}] (0) to (2);
+		\draw[-{Latex[length=1.8mm]}] (2) to (3);
+		\draw[-{Latex[length=1.8mm]}] (1) to (6);
+		\draw[-{Latex[length=1.8mm]}] (1) to (7);
+		\draw[-{Latex[length=1.8mm]}] (6) to (7);
+		\draw[-{Latex[length=1.8mm]}] (6) to (8);
+		\draw[-{Latex[length=1.8mm]}] (8) to (9);
+		\draw[-{Latex[length=1.8mm]}] (9) to (11);
+		\draw[-{Latex[length=1.8mm]}] (11) to (10);
+		\draw[-{Latex[length=1.8mm]}] (10) to (12);
+		\draw[{Latex[length=1.8mm]}-] (8) to (13);
+		\draw[{Latex[length=1.8mm]}-] (13) to (12);
+		\draw[-{Latex[length=1.8mm]}] (14) to (1);
+	\end{pgfonlayer}
+\end{tikzpicture}
+}
+
+\qquad
+
+\scalebox{0.7}{
+\begin{tikzpicture}[baseline=0]
+\begin{pgfonlayer}{nodelayer}
+\node [style=Black] (0) at (1.0, 0.0) {};
+\node [style=White] (1) at (-1.0, 0.0) {};
+\node [](f1) at (0, 0.0) {$f_1$};
+\node [](f2) at (2, 0.0) {$f_2$};
+\end{pgfonlayer}
+\begin{pgfonlayer}{edgelayer}
+\draw [bend left=50, looseness=0.75] (0) to (1);
+\draw [bend right=50, looseness=0.75] (0) to (1);
+\end{pgfonlayer}
+\end{tikzpicture}
+}
+\end{document}

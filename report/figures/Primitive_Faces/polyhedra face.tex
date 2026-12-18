@@ -1,0 +1,22 @@
+\documentclass[border=3pt]{standalone}
+\makeatletter
+\def\input@path{{../}}
+\makeatother
+\usepackage{Dessin-tikz}
+
+\begin{document}
+\scalebox{0.7}{
+\begin{tikzpicture}[baseline=0, scale = 0.82]
+    \draw[gray!50](2,1,0) node[]{$f_6$};
+    \draw[thick](4,2,0)--(0,2,0)--(0,2,2)--(4,2,2)--(4,2,0)--(4,0,0)--(4,0,2)--(0,0,2)--(0,2,2);
+    \draw[thick](4,2,2)--(4,0,2);
+    \draw[gray](4,0,0)--(0,0,0)--(0,2,0);
+    \draw[gray](0,0,0)--(0,0,2);
+    \draw(2,1,2) node[]{$f_1$};
+    \draw(2,2,1) node[]{$f_2$};
+    \draw(4,1,1) node[]{$f_3$};
+    \draw[gray!50](2,0,1) node[]{$f_4$};
+    \draw[gray!50](0,1,1) node[]{$f_5$};
+\end{tikzpicture}
+}
+\end{document}

@@ -1,0 +1,32 @@
+\tikzstyle{A}=[fill=blue, draw=black, shape=circle]
+\tikzstyle{B}=[fill=teal, draw=black, shape=circle]
+\begin{tikzpicture}[thick,
+every fit/.style={ellipse,draw,inner sep=-2pt,text width=30pt}]
+	\begin{pgfonlayer}{nodelayer}
+		\node [style=A] (0) at (-2, 3) {};
+		\node [style=B] (1) at (2, 2.5) {};
+		\node [style=A] (2) at (-2, 2) {};
+		\node [style=A] (3) at (-2, 1) {};
+		\node [style=A] (4) at (-2, 0) {};
+		\node [style=A] (5) at (-2, -1) {};
+		\node [style=B] (6) at (2, 1.5) {};
+		\node [style=B] (7) at (2, 0.5) {};
+		\node [style=B] (8) at (2, -0.5) {};
+	\end{pgfonlayer}
+	\begin{pgfonlayer}{edgelayer}
+		\draw (0) to (1);
+		\draw (0) to (8);
+		\draw (2) to (1);
+		\draw (2) to (6);
+		\draw (2) to (8);
+		\draw (4) to (6);
+		\draw (4) to (7);
+		\draw (5) to (1);
+		\draw (5) to (7);
+	\end{pgfonlayer}
+
+    % the set A
+    \node [blue,fit=(0) (5),label=above:$A$] {};
+    % the set B
+    \node [teal,fit=(1) (8),label=above:$B$] {};
+\end{tikzpicture}

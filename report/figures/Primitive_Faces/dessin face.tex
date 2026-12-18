@@ -1,0 +1,22 @@
+\documentclass[border=3pt]{standalone}
+\makeatletter
+\def\input@path{{../}}
+\makeatother
+\usepackage{Dessin-tikz}
+
+\begin{document}
+\scalebox{0.7}{
+\begin{tikzpicture}[baseline=0]
+\begin{pgfonlayer}{nodelayer}
+\node [style=Black] (0) at (1.0, 0.0) {};
+\node [style=White] (1) at (-1.0, 0.0) {};
+\node [](f1) at (0, 0.0) {$f_1$};
+\node [](f2) at (1.5, 0.0) {$f_2$};
+\end{pgfonlayer}
+\begin{pgfonlayer}{edgelayer}
+\draw [bend left=50, looseness=0.75] (0) to (1);
+\draw [bend right=50, looseness=0.75] (0) to (1);
+\end{pgfonlayer}
+\end{tikzpicture}
+}
+\end{document}

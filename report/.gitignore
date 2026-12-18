@@ -1,0 +1,8 @@
+# Output from compiling individual figures
+/figures/**/*.pdf
+/figures/**/*.aux
+/figures/**/*.fdb_latexmk
+/figures/**/*.fls
+/figures/**/*.log
+/figures/**/*.out
+/figures/**/*.synctex.gz

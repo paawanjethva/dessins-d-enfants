@@ -1,0 +1,36 @@
+\documentclass[border=3pt]{standalone}
+\usepackage{Dessin-tikz}
+
+\begin{document}
+% }
+
+\scalebox{1}{
+\begin{tikzpicture}[baseline=0, scale = 1]
+    \begin{pgfonlayer}{nodelayer}
+        \node [style=Black] (0) at (0.0, 0.0) {};
+        \node [] (1) at (1.0, 0.0) {};
+        \node [] (2) at (-0.5, 0.86) {};
+        \node [] (3) at (-0.5, -0.86) {};
+    \end{pgfonlayer}
+    \begin{pgfonlayer}{edgelayer}
+        \draw [ultra thick, violet] (0) to (1);
+        \draw [ultra thick, red] (0) to (2);
+        \draw [ultra thick, teal] (0) to (3);
+    \end{pgfonlayer}
+\end{tikzpicture}
+
+\begin{tikzpicture}[baseline=0, scale = 1]
+    \begin{pgfonlayer}{nodelayer}
+        \node [style=Black] (0) at (0.0, 0.0) {};
+        \node [] (1) at (1.0, 0.0) {};
+        \node [] (2) at (-0.5, 0.86) {};
+        \node [] (3) at (-0.5, -0.86) {};
+    \end{pgfonlayer}
+    \begin{pgfonlayer}{edgelayer}
+        \draw [ultra thick, red] (0) to (1);
+        \draw [ultra thick, violet] (0) to (2);
+        \draw [ultra thick, teal] (0) to (3);
+    \end{pgfonlayer}
+\end{tikzpicture}
+}
+\end{document}

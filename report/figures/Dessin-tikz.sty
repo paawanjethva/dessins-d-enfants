@@ -1,0 +1,11 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{\@currpath\@currname}[Drawing styles for dessins d'enfants]
+\RequirePackage{tikz}
+\usetikzlibrary{arrows.meta,backgrounds,calc,chains,fit,positioning,shapes}
+
+% Draw the edges behind the vertices so that white vertices are opaque.
+\pgfdeclarelayer{edgelayer}
+\pgfdeclarelayer{nodelayer}
+\pgfsetlayers{background,edgelayer,nodelayer,main}
+\tikzset{none/.style={draw=none,inner sep=0pt}}
+\input{dessin-style.tikzstyles}

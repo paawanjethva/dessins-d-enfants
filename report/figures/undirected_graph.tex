@@ -1,0 +1,38 @@
+\documentclass[border=3pt]{standalone}
+\usepackage{Dessin-tikz}
+
+\begin{document}
+\scalebox{0.7}{
+\begin{tikzpicture}[baseline=0, scale = 1]
+    \begin{pgfonlayer}{nodelayer}
+        \node [circle, fill=red] (1) at (-1.0, -1.0) {};
+        \node [circle, fill=red] (2) at (1.0, -1.0) {};
+        \node [circle, fill=red] (3) at (1.0, 1.0) {};
+        \node [circle, fill=red] (4) at (-1.0, 1.0) {};
+
+        \node [text = red] (label) at (0, 0) {Undirected};
+    \end{pgfonlayer}
+    \begin{pgfonlayer}{edgelayer}
+        \draw[thick, red] (1) -- (2) -- (3) -- (4) -- (1);
+    \end{pgfonlayer}
+\end{tikzpicture}
+\hspace{0.2cm}
+
+\begin{tikzpicture}[baseline=0, scale = 1]
+    \begin{pgfonlayer}{nodelayer}
+        \node [circle, fill=olive] (1) at (-1.0, -1.0) {};
+        \node [circle, fill=olive] (2) at (1.0, -1.0) {};
+        \node [circle, fill=olive] (3) at (1.0, 1.0) {};
+        \node [circle, fill=olive] (4) at (-1.0, 1.0) {};
+
+        \node [text = olive] (label) at (0, 0) {Directed};
+    \end{pgfonlayer}
+    \begin{pgfonlayer}{edgelayer}
+        \draw[{Latex[width=3mm]}-, thick, olive] (1) to (2);
+        \draw[-{Latex[width=3mm]}, thick, olive] (2) to (3);
+        \draw[{Latex[width=3mm]}-, thick, olive] (3) to (4);
+        \draw[-{Latex[width=3mm]}, thick, olive] (4) to (1);
+    \end{pgfonlayer}
+\end{tikzpicture}
+}
+\end{document}

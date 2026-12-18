@@ -1,0 +1,44 @@
+\documentclass[border=3pt]{standalone}
+\usepackage{Dessin-tikz}
+
+\begin{document}
+\scalebox{0.5}{
+\begin{tikzpicture}[
+    baseline = 0,
+    scale = 0.5,
+    thick,
+    every node/.style={draw,circle},
+    a/.style={fill=blue},
+    b/.style={fill=teal},
+    every fit/.style={ellipse,draw,inner sep=-2pt,text width=30pt}
+]
+
+    % the vertices of A
+    \begin{scope}[start chain=going below,node distance=7pt]
+    \foreach \i in {1,2,...,5}
+      \node[a,on chain] (a\i) {};
+    \end{scope}
+
+    % the vertices of B
+    \begin{scope}[xshift=5cm,yshift=-0.5cm,start chain=going below,node distance=7pt]
+    \foreach \i in {1,2,...,4}
+      \node[b,on chain] (b\i) {};
+    \end{scope}
+
+    % the set A
+    \node [blue,fit=(a1) (a5),label=above:\large$A$] {};
+    % the set B
+    \node [teal,fit=(b1) (b4),label=above:\large$B$] {};
+
+    % the edges
+    \draw (a1) -- (b1);
+    \draw (a2) -- (b1);
+    \draw (a2) -- (b2);
+    \draw (a2) -- (b4);
+    \draw (a4) -- (b3);
+    \draw (a4) -- (b2);
+    \draw (a5) -- (b1);
+    \draw (a5) -- (b3);
+\end{tikzpicture}
+}
+\end{document}

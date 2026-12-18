@@ -1,0 +1,31 @@
+\documentclass[border=3pt]{standalone}
+\usepackage{Dessin-tikz}
+
+\begin{document}
+\scalebox{0.9}{
+\begin{tikzpicture}[baseline=0, scale = 1.5]
+\begin{pgfonlayer}{nodelayer}
+\node [style=White, scale = 1.5] (s1) at (0.0, 0.0) {};
+\node [style=Black, scale = 1.5] (s2) at (-1.0, 0.0) {};
+\node (l0) at (-0.5, 0.4) {$x$};
+\node (l1) at (-0.5, -0.4) {$y$};
+
+\node [style=Black, scale = 1.5] (t2) at (2.0, 0.0) {};
+\node [style=White, scale = 1.5] (t1) at (3.0, 0.0) {};
+\node (l0) at (2.5, 0.15) {$c$};
+
+\node (l0) at (1, 0.4) {$\alpha: x,y \mapsto c$};
+\node (l0) at (1, -0.4) {$\beta: c \mapsto x$};
+\end{pgfonlayer}
+\begin{pgfonlayer}{edgelayer}
+\draw [bend left=50, looseness=0.75, thick] (s1) to (s2);
+\draw [bend right=50, looseness=0.75, thick] (s1) to (s2);
+
+\draw [thick] (t1) to (t2);
+
+\draw[latex-, ultra thick] (0.3,-0.2) to (1.7,-0.2);
+\draw[-latex, ultra thick] (0.3,0.2) to (1.7,0.2);
+\end{pgfonlayer}
+\end{tikzpicture}
+}
+\end{document}

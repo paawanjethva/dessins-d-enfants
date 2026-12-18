@@ -1,0 +1,50 @@
+\documentclass[border=3pt]{standalone}
+\usepackage{Dessin-tikz}
+
+\begin{document}
+% }
+
+\scalebox{0.8}{
+\begin{tikzpicture}[baseline = 0, scale = 1]
+	\begin{pgfonlayer}{nodelayer}
+		\node [style=White] (0) at (0, 1) {};
+		\node [style=Black] (1) at (0, -1) {};
+        \node [](f1) at (-0.5, 0) {$f_1$};
+        \node [](f2) at (0.5, 0) {$f_2$};
+        \node [](f3) at (1.3, 0) {$f_3$};
+
+        \node [] (d0) at ([xshift=-0.1cm, yshift = -0.1cm]0) {};
+        \node [] (d1) at ([xshift=-0.1cm, yshift = 0.1cm]1) {};
+        \node [] (d2) at ([xshift=-0.1cm, yshift = 0.1cm]0) {};
+        \node [] (d3) at ([xshift=-0.1cm, yshift = -0.1cm]1) {};
+	\end{pgfonlayer}
+	\begin{pgfonlayer}{edgelayer}
+		\draw [bend left=75, looseness=1.50] (0) to (1);
+		\draw [bend left=75, looseness=1.50] (1) to (0);
+		\draw (0) to (1);
+
+        \draw [bend left=75, looseness=1.50, red, -latex] (d3) to (d2);
+        \draw[red, -latex] (d0) to (d1);
+	\end{pgfonlayer}
+\end{tikzpicture}
+
+\begin{tikzpicture}[baseline = 0, scale = 1]
+	\begin{pgfonlayer}{nodelayer}
+		\node [style=White] (0) at (0, 1) {};
+		\node [style=Black] (1) at (0, -1) {};
+        \node [](f1) at (0.3, 0) {$f_1$};
+
+        \node [] (d0) at ([xshift=0.1cm, yshift = 0.1cm]0) {};
+        \node [] (d1) at ([xshift=0.1cm, yshift = -0.1cm]1) {};
+        \node [] (d2) at ([xshift=-0.1cm, yshift = 0.1cm]0) {};
+        \node [] (d3) at ([xshift=-0.1cm, yshift = -0.1cm]1) {};
+	\end{pgfonlayer}
+	\begin{pgfonlayer}{edgelayer}
+		\draw [bend left=75, looseness=1.50] (0) to (1);
+		\draw [bend left=75, looseness=1.50] (1) to (0);
+		\draw [in=-150, out=-90, looseness=1.50] (0) to (1);
+
+	\end{pgfonlayer}
+\end{tikzpicture}
+}
+\end{document}

@@ -1,0 +1,23 @@
+\documentclass[border=3pt]{standalone}
+\makeatletter
+\def\input@path{{../}}
+\makeatother
+\usepackage{Dessin-tikz}
+
+\begin{document}
+\scalebox{1}{
+\begin{tikzpicture}[baseline = 0, scale = 0.8]
+\begin{pgfonlayer}{nodelayer}
+\node [style=White] (3) at (0.0, 0.0) {};
+\node [style=Black] (0) at (1.0, 0.0) {};
+\node [style=Black] (1) at (-0.5, 0.9) {};
+\node [style=Black] (2) at (-0.5, -0.9) {};
+\end{pgfonlayer}
+\begin{pgfonlayer}{edgelayer}
+\draw  (0) to (3);
+\draw  (1) to (3);
+\draw  (2) to (3);
+\end{pgfonlayer}
+\end{tikzpicture}
+}
+\end{document}

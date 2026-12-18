@@ -1,0 +1,106 @@
+\documentclass[border=3pt]{standalone}
+\usepackage{Dessin-tikz}
+
+\begin{document}
+\scalebox{1}{
+\begin{tikzpicture}[baseline=0]
+\begin{pgfonlayer}{nodelayer}
+\node [style=Black] (0) at (0.0, 0.0) {};
+\node [style=White] (1) at (1.0, 0.0) {};
+\node [style=White] (2) at (-0.5, 0.86) {};
+\node [style=White] (3) at (-0.5, -0.86) {};
+\end{pgfonlayer}
+\begin{pgfonlayer}{edgelayer}
+\draw  (0) to (1);
+\draw  (0) to (2);
+\draw  (0) to (3);
+\end{pgfonlayer}
+\end{tikzpicture}\qquad
+
+\begin{tikzpicture}[baseline=0]
+\begin{pgfonlayer}{nodelayer}
+\node [style=White] (3) at (0.0, 0.0) {};
+\node [style=Black] (0) at (1.0, 0.0) {};
+\node [style=Black] (1) at (-0.5, 0.86) {};
+\node [style=Black] (2) at (-0.5, -0.86) {};
+\end{pgfonlayer}
+\begin{pgfonlayer}{edgelayer}
+\draw  (0) to (3);
+\draw  (1) to (3);
+\draw  (2) to (3);
+\end{pgfonlayer}
+\end{tikzpicture}\qquad
+
+\begin{tikzpicture}[baseline=0]
+\begin{pgfonlayer}{nodelayer}
+\node [style=White] (2) at (0.0, 0.0) {};
+\node [style=Black] (1) at (1.0, 0.0) {};
+\node [style=Black] (0) at (-1.0, 0.0) {};
+\end{pgfonlayer}
+\begin{pgfonlayer}{edgelayer}
+\draw  (0) to (2);
+\draw [bend left=75, looseness=1.25] (1) to (2);
+\draw [bend right=75, looseness=1.25] (1) to (2);
+\end{pgfonlayer}
+\end{tikzpicture}\qquad
+
+\begin{tikzpicture}[baseline=0]
+\begin{pgfonlayer}{nodelayer}
+\node [style=Black] (0) at (0.0, 0.0) {};
+\node [style=White] (2) at (1.0, 0.0) {};
+\node [style=White] (1) at (-1.0, 0.0) {};
+\end{pgfonlayer}
+\begin{pgfonlayer}{edgelayer}
+\draw (0) to (1);
+\draw [bend left=75, looseness=1.25] (0) to (2);
+\draw [bend right=75, looseness=1.25] (0) to (2);
+\end{pgfonlayer}
+\end{tikzpicture}\qquad
+
+\begin{tikzpicture}[baseline=0]
+\begin{pgfonlayer}{nodelayer}
+\node [style=Black] (2) at (0.0, 0.0) {};
+\node [style=White] (1) at (-1.0, 0.0) {};
+\node [style=White] (0) at (1.0, 0.0) {};
+\node [style=Black] (3) at (-2.0, 0.0) {};
+\end{pgfonlayer}
+\begin{pgfonlayer}{edgelayer}
+\draw  (0) to (2);
+\draw  (1) to (2);
+\draw  (1) to (3);
+\end{pgfonlayer}
+\end{tikzpicture}\qquad
+
+\begin{tikzpicture}[baseline=0]
+\begin{pgfonlayer}{nodelayer}
+\node [style=Black] (0) at (0.0, -1.0) {};
+\node [style=White] (1) at (0.0, 1.0) {};
+
+\node at (-1.18, 0) {$1$};
+\node at (0.18, 0) {$2$};
+\node at (1.18, 0) {$3$};
+\end{pgfonlayer}
+\begin{pgfonlayer}{edgelayer}
+\draw (0) to (1);
+\draw [bend left=75, looseness=1.5]  (0) to (1);
+\draw [bend right=75, looseness=1.5]  (0) to (1);
+\end{pgfonlayer}
+\end{tikzpicture}\qquad
+
+\begin{tikzpicture}[baseline=0]
+\begin{pgfonlayer}{nodelayer}
+\node [style=Black] (0) at (0.0, -1.0) {};
+\node [style=White] (1) at (0.0, 1.0) {};
+
+\node at (-1.2, 0) {$1$};
+\node at (0.05, 0) {$2$};
+\node at (1.2, 0) {$3$};
+\end{pgfonlayer}
+\begin{pgfonlayer}{edgelayer}
+\draw [in=-160, out=270, looseness=1.5] (1) to (0);
+\draw [bend left=75, looseness=1.5]  (0) to (1);
+\draw [bend right=75, looseness=1.5]  (0) to (1);
+\end{pgfonlayer}
+\end{tikzpicture}\qquad
+}
+\end{document}

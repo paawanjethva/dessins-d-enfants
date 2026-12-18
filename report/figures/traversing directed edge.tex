@@ -1,0 +1,15 @@
+\documentclass[border=3pt]{standalone}
+\usepackage{Dessin-tikz}
+
+\begin{document}
+\begin{tikzpicture}
+\begin{pgfonlayer}{nodelayer}
+    \node [style=White] (0) at (1.0, 0.0) {};
+    \node [style=Black] (1) at (-1.0, 0.0) {};
+\end{pgfonlayer}
+\begin{pgfonlayer}{edgelayer}
+    \draw [thick]  (0) to (1);
+    \draw [-stealth, line width = 2, color = red] (-0.8,0.3) -- (0.8,0.3);
+\end{pgfonlayer}
+\end{tikzpicture}
+\end{document}
